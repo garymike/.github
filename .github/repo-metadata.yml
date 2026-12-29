@@ -1,0 +1,20 @@
+# Declare the intended visibility and purpose of this repo.
+# The github-security-audit skill checks this against actual GitHub settings
+# and flags any mismatch as a finding.
+#
+# visibility: public | private
+# purpose: free-text description of what this repo is for
+# automerge: tested | scanned | manual. Which Dependabot PRs auto-merge once the
+#   required checks pass.
+#   tested = minor/patch everywhere (required checks run the code);
+#   scanned = GitHub Actions + minor/patch security updates (required checks are scans);
+#   manual = nothing.
+# deploys-on-merge: none | pages | render | komodo | ghcr. What a merge to main ships.
+
+visibility: public
+automerge: manual
+deploys-on-merge: none
+purpose: >
+  Account-wide defaults for garymike's repositories. Holds the shared
+  SECURITY.md that every repo without its own policy inherits. It has to stay
+  public for GitHub to apply it.
